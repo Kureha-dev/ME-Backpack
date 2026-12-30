@@ -8,6 +8,8 @@ When placed down, it functions like an AE2 ME Chest; when worn as a backpack, it
 
 Required MODS
 ============
+## As a fundamental prerequisite, the mod loader must be NeoForge (version 21.1.247 or higher).
+
 Applied Energistics 2 (ver. 19.2.18 or higher )
 
 Mekanism (ver. 10.7.15 or higher (recommend ver. 10.7.19 or 20)/ Optional (To add integration features in upcoming add-ons) )
