@@ -85,3 +85,10 @@ Super Useful AE2 Backpack
     versionRange="[9.5,10)"
     ordering="AFTER"
     side="BOTH"
+
+[[dependencies.${mod_id}]]
+    modId="jei"
+    type="optional"
+    versionRange="[19.21,20)"
+    ordering="AFTER"
+    side="CLIENT"
