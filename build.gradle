@@ -27,6 +27,15 @@ sourceSets.main.resources {
 
 repositories {
     // Add here additional repositories if required by some of the dependencies below.
+    mavenCentral()
+
+    maven {
+        name = "Curios Maven"
+        url = "https://maven.theillusivec4.top/"
+        content {
+            includeGroup "top.theillusivec4.curios"
+        }
+    }
 }
 
 base {
@@ -142,6 +151,11 @@ dependencies {
 
     // 開発環境でAE2を実際に読み込む
     localRuntime "org.appliedenergistics:appliedenergistics2:${ae2_version}"
+
+    compileOnly "top.theillusivec4.curios:curios-neoforge:${curios_version}:api"
+
+    // 開発実行時にCurios本体を読み込む
+    localRuntime "top.theillusivec4.curios:curios-neoforge:${curios_version}"
 }
 
 // This block of code expands all declared replace properties in the specified resource targets.

@@ -70,10 +70,18 @@ Super Useful AE2 Backpack
     versionRange="${minecraft_version_range}"
     ordering="NONE"
     side="BOTH"
+
 # AE2 DEPENDENCIES
 [[dependencies.${mod_id}]]
-modId="ae2"
-type="required"
-versionRange="[19.2,20)"
-ordering="AFTER"
-side="BOTH"
+    modId="ae2"
+    type="required"
+    versionRange="[19.2,20)"
+    ordering="AFTER"
+    side="BOTH"
+
+[[dependencies.${mod_id}]]
+    modId="curios"
+    type="required"
+    versionRange="[9.5,10)"
+    ordering="AFTER"
+    side="BOTH"

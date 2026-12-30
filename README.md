@@ -12,6 +12,8 @@ Required MODS
 
 Applied Energistics 2 (ver. 19.2.18 or higher )
 
+Curios API(ver. 9.5.1+1.21.1  or higher )
+
 Mekanism (ver. 10.7.15 or higher (recommend ver. 10.7.19 or 20)/ Optional (To add integration features in upcoming add-ons) )
 
 Create (ver. 6.1.10 / Optional (To add integration features in upcoming add-ons) )

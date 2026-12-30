@@ -15,6 +15,8 @@ ME Backpack (Minecraft Neoforge 1.21.1専用)
 
 Applied Energistics 2 (ver. 19.2.18 以上)
 
+Curios API(ver. 9.5.1+1.21.1 以上)
+
 Mekanism (ver. 10.7.15 以上 (10.7.19 または 10.7.20推奨)/ 現時点では必須依存ではないです(今後のバージョンにて追加要素で必要になります) )
 
 Create (ver. 6.1.10 /　現時点では必須依存ではないです(今後のバージョンにて追加要素で必要になります) )
