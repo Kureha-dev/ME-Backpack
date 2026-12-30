@@ -1,3 +1,4 @@
+**English** | [日本語](README_ja.md)
 
 ME Backpack (for Minecraft Neoforge 1.21.1)
 =======
