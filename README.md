@@ -20,6 +20,7 @@ caution
 =======
 This mod is under constant development, so it may occasionally include breaking changes.
 
+### Also, I will not be backporting this to the 1.20.1 Forge environment (with some exceptions, the license is LGPLv3, so feel free to do it yourself if you’d like).
 for modder
 ==========
 
