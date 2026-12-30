@@ -1,25 +1,25 @@
 
-Installation information
+ME Backpack (for Minecraft Neoforge 1.21.1)
 =======
+ This MOD adds a Backpack with Unique system with AE2 Ecosystem.
 
-This template repository can be directly cloned to get you started with a new
-mod. Simply create a new repository cloned from this one, by following the
-instructions provided by [GitHub](https://docs.github.com/en/repositories/creating-and-managing-repositories/creating-a-repository-from-a-template).
+When placed down, it functions like an AE2 ME Chest; when worn as a backpack, it acts like an ME Portable Cell with fewer restrictions.
 
-Once you have your clone, simply open the repository in the IDE of your choice. The usual recommendation for an IDE is either IntelliJ IDEA or Eclipse.
-
-If at any point you are missing libraries in your IDE, or you've run into problems you can
-run `gradlew --refresh-dependencies` to refresh the local cache. `gradlew clean` to reset everything 
-{this does not affect your code} and then start the process again.
-
-Mapping Names:
+Required MODS
 ============
-By default, the MDK is configured to use the official mapping names from Mojang for methods and fields 
-in the Minecraft codebase. These names are covered by a specific license. All modders should be aware of this
-license. For the latest license text, refer to the mapping file itself, or the reference copy here:
-https://github.com/NeoForged/NeoForm/blob/main/Mojang.md
+Applied Energistics 2 (ver. 19.2.18 or higher )
 
-Additional Resources: 
+Mekanism (ver. 10.7.15 or higher (recommend ver. 10.7.19 or 20)/ Optional (To add integration features in upcoming add-ons) )
+
+Create (ver. 6.1.10 / Optional (To add integration features in upcoming add-ons) )
+
+caution
+=======
+This mod is under constant development, so it may occasionally include breaking changes.
+
+for modder
 ==========
-Community Documentation: https://docs.neoforged.net/  
-NeoForged Discord: https://discord.neoforged.net/
+
+I always welcome issues and pull requests for this mod.
+
+I will address them to the best of my ability.
